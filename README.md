@@ -2,11 +2,7 @@
 
 Hello Universe 🌌 This is my profile — exploring Full Stack Dev, Cybersecurity, and AI/ML. Learning, building, breaking (ethically) 🔧🤖🔐
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zingerw1/zingerw1/output/snake_dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zingerw1/zingerw1/output/snake_light.svg" />
-  <img src="https://raw.githubusercontent.com/zingerw1/zingerw1/output/snake_light.svg" alt="Snake animation" />
-</picture>
+
 
 ###
 <h2 align="left">💻 Tech Stack:</h2>
